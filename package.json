@@ -1,0 +1,8 @@
+{
+  "name": "jung-proxy",
+  "version": "1.0.0",
+  "description": "Anthropic API proxy for Jung dream chatbot",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
